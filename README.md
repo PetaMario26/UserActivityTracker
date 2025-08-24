@@ -3,4 +3,4 @@ Process and activity monitoring script in PowerShell. Tracks opened/closed appli
 
 
 This is a small PowerShell project originally developed as a university assignment.  
-It is a simple application that monitors user activity when running. It was with powershell.
+It is a simple application that monitors user activity when running. It was made with powershell.
